@@ -1,0 +1,36 @@
+.env
+# === Python & Bytecode ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.python-version
+
+# === Environment & Secrets (CRITICAL) ===
+.env
+.venv
+env/
+venv/
+ENV/
+auth.json
+secrets.json
+
+# === Django Specific ===
+db.sqlite3
+db.sqlite3-journal
+media/
+static/
+staticfiles/
+temp/
+tmp/
+
+# === IDEs & Editors ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# === Project Specific (PDF Temporary storage) ===
+# Agar aapne 'temp/' folder banaya hai PDFs ke liye:
+temp/*.pdf
